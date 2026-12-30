@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+Binary search works on an ordered list by checking the middle element.
+
+00:00:07.000 --> 00:00:14.000
+If the target is smaller, continue in the left half of the list.
+
+00:00:14.000 --> 00:00:21.000
+If the target is larger, continue in the right half.
+
+00:00:21.000 --> 00:00:29.000
+Each comparison removes about half the remaining candidates.
+
+00:00:29.000 --> 00:00:36.000
+That repeated halving gives logarithmic time complexity.
+
+00:00:36.000 --> 00:00:43.000
+An unordered list needs sorting before this method can be applied.
